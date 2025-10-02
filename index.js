@@ -81,7 +81,7 @@ app.get('/history', async (req, res) => {
 
   // ❌ Pas de cache du tout → on attend le fetch puis on stocke
   console.log(`🚀 No cache yet for ${cacheKey}, fetching now`);
-  const oneMonthAgo = now - 30 * 24 * 60 * 60 * 1000;
+  const oneMonthAgo = now - 90 * 24 * 60 * 60 * 1000;
   const url = `${BASE_URL}?trading_pair=${pairName}&startDate=${oneMonthAgo}&endDate=${now}&interval=${interval}`;
 
   try {
