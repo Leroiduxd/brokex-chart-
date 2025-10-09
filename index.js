@@ -20,9 +20,10 @@ const PAIR_MAP = {
   5013: 'nzd_usd', 5011: 'usd_cad', 5012: 'usd_chf', 5001: 'usd_jpy',
   5501: 'xag_usd', 5500: 'xau_usd', 0: 'btc_usdt', 1: 'eth_usdt',
   10: 'sol_usdt', 14: 'xrp_usdt', 5: 'avax_usdt', 3: 'doge_usdt',
-  15: 'trx_usdt', 16: 'ada_usdt', 90: 'sui_usdt', 2: 'link_usdt', 
-  6034: 'NIKE_USD', 6113: 'SPDIA_USD', 6114: 'QQQM_USD', 6115: 'IWM_USD' 
+  15: 'trx_usdt', 16: 'ada_usdt', 90: 'sui_usdt', 2: 'link_usdt',
+  6034: 'nike_usd', 6113: 'spdia_usd', 6114: 'qqqm_usd', 6115: 'iwm_usd'
 };
+
 
 // ✅ Cache mémoire : key = `${pair}-${interval}`, value = { timestamp, data }
 const cache = new Map();
